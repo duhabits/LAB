@@ -6,10 +6,10 @@
 
 struct Calculator
 {
-    я очивку хочу
+    я очивку хочу  фыввфыв!!!!!!!!!!!!!!!!!!
 
         std::string name;
-    double cost;
+    double cost; 
     int number;
     std::string colour;
 };
