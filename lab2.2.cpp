@@ -6,7 +6,7 @@
 
 struct Calculator
 {
-    я очивку хочу
+    я очивку хочу !!!!!!!!!!!!!!!!!!
 
         std::string name;
     double cost;
